@@ -1,0 +1,1 @@
+[description](https://github.com/rbkmoney/three-ds-server-compose/tree/master/pseudo-schedulator#pseudo-schedulator)
