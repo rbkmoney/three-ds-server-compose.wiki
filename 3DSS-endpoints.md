@@ -1,0 +1,1 @@
+[description](https://github.com/rbkmoney/three-ds-server-compose/blob/master/3DSS%20detailed%20Description.md#описание)
